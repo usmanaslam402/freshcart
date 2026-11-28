@@ -1,0 +1,10 @@
+{
+  "name": "freshcart",
+  "version": "1.0.0",
+  "description": "Grocery marketplace storefront with per-store delivery fees, minimums and coupons",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
